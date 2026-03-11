@@ -1,0 +1,11 @@
+room-design-app/
+├── src/
+│   ├── app/
+│   │   ├── page.tsx          # 主页面
+│   │   ├── api/
+│   │   │   ├── analyze/     # 空间识别API
+│   │   │   └── generate/    # 图像生成API
+│   │   └── layout.tsx
+│   └── lib/openai.ts        # OpenAI配置
+├── .env.local               # 环境变量
+└── package.json
